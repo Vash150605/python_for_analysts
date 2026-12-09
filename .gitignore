@@ -1,0 +1,13 @@
+# Local Python environments and generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+practice_*
+*.aux
+*.log
+*.out
+*.toc
+.DS_Store
+Thumbs.db

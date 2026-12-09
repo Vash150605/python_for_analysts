@@ -1,0 +1,6 @@
+region,product,amount,quantity
+West,A,100,2
+East,B,80,1
+West,B,50,1
+East,A,,3
+North,A,0,0

@@ -1,0 +1,7 @@
+order_id,region,quantity,price,status
+O101,West,2,150,paid
+O102,East,1,250,new
+O103,West,3,100,paid
+O104,North,1,400,paid
+O105,East,2,75,refunded
+O106,North,0,200,paid

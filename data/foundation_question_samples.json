@@ -1,0 +1,37 @@
+{
+  "01-Q25": {
+    "source_count": 65,
+    "export_count": 58
+  },
+  "02-Q25": {
+    "unit_price": 75,
+    "old_quantity": 4,
+    "new_quantity": 6
+  },
+  "03-Q21": {
+    "quantity": "4",
+    "unit_price": "12.50",
+    "shipping": "2.00"
+  },
+  "04-Q22": {
+    "visits": 240,
+    "conversions": 36
+  },
+  "05-Q21": {
+    "quantities": [
+      2,
+      3
+    ],
+    "prices": [
+      100,
+      150
+    ]
+  },
+  "06-Q25": {
+    "amount": 750,
+    "free_shipping_threshold": 1000,
+    "reduced_shipping_threshold": 500,
+    "reduced_fee": 50,
+    "standard_fee": 100
+  }
+}

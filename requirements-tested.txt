@@ -1,0 +1,3 @@
+# Exact versions used with Python 3.13.5 in release verification.
+numpy==2.3.5
+pandas==2.2.3
